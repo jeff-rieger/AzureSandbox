@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__azure-sql__list_connections",
+      "mcp__azure-sql__list_tables",
+      "mcp__azure-sql__execute_query",
+      "mcp__azure-sql__test_connection",
+      "mcp__azure-sql__describe_table"
+    ]
+  },
+  "outputStyle": "Explanatory"
+}
